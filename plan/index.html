@@ -39,6 +39,7 @@ section{padding-top:52px !important;padding-bottom:12px !important}
 .hscroll{display:flex !important;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;margin:0 -24px !important;padding:0 24px 10px !important;scrollbar-width:none}
 .hscroll::-webkit-scrollbar,.tuto::-webkit-scrollbar{display:none}
 .hcard{flex:0 0 78% !important;scroll-snap-align:center}
+.offer{padding:24px !important;gap:18px !important;border-radius:24px !important}.offer>div:first-child{flex:1 1 100% !important;gap:8px !important}.offer-t{font-size:26px !important;line-height:1.08 !important}.offer>div:first-child p{font-size:14px !important}.offer-buy{flex-direction:row !important;align-items:center !important;justify-content:space-between;width:100%;flex-wrap:wrap}.offer-p{font-size:38px !important}.offer-buy a{padding:14px 18px !important;font-size:16px !important}
 .visfirst{flex-direction:column !important;align-items:stretch !important;gap:22px !important}
 .visfirst>div{flex:0 0 auto !important;width:100%}
 .visfirst>.vis{order:-1}
@@ -46,7 +47,7 @@ section{padding-top:52px !important;padding-bottom:12px !important}
 .tuto>section{flex:0 0 86%;scroll-snap-align:center;padding:0 !important}
 .tuto .step{flex-direction:column !important;flex-wrap:nowrap !important;align-items:stretch !important;gap:16px !important}
 .tuto .step>div{flex:0 0 auto !important;width:100%}
-.tuto .step>.vis{order:-1;min-height:0 !important;padding:22px !important}
+.tuto .step>.vis{order:2;min-height:0 !important;padding:22px !important}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none !important}}
 
@@ -64,7 +65,7 @@ section{padding-top:52px !important;padding-bottom:12px !important}
 <div class="h-chips" style="display: flex; flex-wrap: wrap; gap: 12px">
 <span style="padding: 10px 16px; border-radius: 999px; background: #46605F; font-size: 15px">5 étapes</span>
 <span style="padding: 10px 16px; border-radius: 999px; background: #46605F; font-size: 15px">Un skill Claude</span>
-<span style="padding: 10px 16px; border-radius: 999px; background: #46605F; font-size: 15px">Quelques minutes, une seule fois</span>
+<span style="padding: 10px 16px; border-radius: 999px; background: #46605F; font-size: 15px">Quelques minutes</span>
 <span style="padding: 10px 16px; border-radius: 999px; background: #46605F; font-size: 15px">Zéro ligne de code</span>
 </div>
 <a class="h-cta" href="#app" style="align-self: flex-start; margin-top: 8px; padding: 16px 28px; border-radius: 14px; background: #CBD2C4; color: #313E46; text-decoration: none; font-weight: 700; font-size: 17px; animation: glow 2.4s infinite">Découvrir l'app</a>
@@ -95,19 +96,19 @@ section{padding-top:52px !important;padding-bottom:12px !important}
 <p class="swipe" style="display: none; margin: -24px 0 0; font-size: 14px; color: #56645F">Fais glisser pour voir les 4 écrans →</p>
 <div class="shots" style="display: flex; flex-wrap: wrap; gap: 28px; justify-content: center; align-items: flex-start">
 <figure class="shot" style="margin: 0; flex: 1 1 220px; max-width: 250px; display: flex; flex-direction: column; align-items: center; gap: 16px">
-<div style="width: 100%; border-radius: 36px; background: #0C0D0E; padding: 9px; box-sizing: border-box; box-shadow: 0 20px 40px rgba(49,62,70,.25); animation: float 6s 0s ease-in-out infinite"><div style="border-radius: 28px; overflow: hidden"><img src="img/home.jpg" alt="La semaine : séance faite hier cochée, séance clé au seuil aujourd'hui avec son schéma et le bouton d'envoi sur la montre" style="display: block; width: 100%; height: auto"></div></div>
+<div style="width: 100%; border-radius: 36px; background: #0C0D0E; padding: 9px; box-sizing: border-box; box-shadow: 0 20px 40px rgba(49,62,70,.25)"><div style="border-radius: 28px; overflow: hidden"><img src="img/home.jpg" alt="La semaine : séance faite hier cochée, séance clé au seuil aujourd'hui avec son schéma et le bouton d'envoi sur la montre" style="display: block; width: 100%; height: auto"></div></div>
 <figcaption style="text-align: center; display: flex; flex-direction: column; gap: 4px"><b style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 20px">Ta semaine</b><span style="font-size: 15px; color: #56645F; line-height: 1.45">Hier cochée, aujourd'hui ta séance clé, prête à partir sur ta montre.</span></figcaption>
 </figure>
 <figure class="shot" style="margin: 0; flex: 1 1 220px; max-width: 250px; display: flex; flex-direction: column; align-items: center; gap: 16px">
-<div style="width: 100%; border-radius: 36px; background: #0C0D0E; padding: 9px; box-sizing: border-box; box-shadow: 0 20px 40px rgba(49,62,70,.25); animation: float 6s 1.5s ease-in-out infinite"><div style="border-radius: 28px; overflow: hidden"><img src="img/seuil.jpg" alt="Détail d'une séance au seuil : 3 × 10 min, schéma, allures, consignes" style="display: block; width: 100%; height: auto"></div></div>
+<div style="width: 100%; border-radius: 36px; background: #0C0D0E; padding: 9px; box-sizing: border-box; box-shadow: 0 20px 40px rgba(49,62,70,.25)"><div style="border-radius: 28px; overflow: hidden"><img src="img/seuil.jpg" alt="Détail d'une séance au seuil : 3 × 10 min, schéma, allures, consignes" style="display: block; width: 100%; height: auto"></div></div>
 <figcaption style="text-align: center; display: flex; flex-direction: column; gap: 4px"><b style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 20px">Séance au seuil</b><span style="font-size: 15px; color: #56645F; line-height: 1.45">3 × 10 min à 4'03–4'08, allure chaleur, échauffement et récup.</span></figcaption>
 </figure>
 <figure class="shot" style="margin: 0; flex: 1 1 220px; max-width: 250px; display: flex; flex-direction: column; align-items: center; gap: 16px">
-<div style="width: 100%; border-radius: 36px; background: #0C0D0E; padding: 9px; box-sizing: border-box; box-shadow: 0 20px 40px rgba(49,62,70,.25); animation: float 6s 3s ease-in-out infinite"><div style="border-radius: 28px; overflow: hidden"><img src="img/sortie_longue.jpg" alt="Détail d'une sortie longue de 20 km avec 4 km à allure objectif" style="display: block; width: 100%; height: auto"></div></div>
+<div style="width: 100%; border-radius: 36px; background: #0C0D0E; padding: 9px; box-sizing: border-box; box-shadow: 0 20px 40px rgba(49,62,70,.25)"><div style="border-radius: 28px; overflow: hidden"><img src="img/sortie_longue.jpg" alt="Détail d'une sortie longue de 20 km avec 4 km à allure objectif" style="display: block; width: 100%; height: auto"></div></div>
 <figcaption style="text-align: center; display: flex; flex-direction: column; gap: 4px"><b style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 20px">Sortie longue</b><span style="font-size: 15px; color: #56645F; line-height: 1.45">20 km dont 4 km à allure semi, nutrition et hydratation.</span></figcaption>
 </figure>
 <figure class="shot" style="margin: 0; flex: 1 1 220px; max-width: 250px; display: flex; flex-direction: column; align-items: center; gap: 16px">
-<div style="width: 100%; border-radius: 36px; background: #0C0D0E; padding: 9px; box-sizing: border-box; box-shadow: 0 20px 40px rgba(49,62,70,.25); animation: float 6s 4.5s ease-in-out infinite"><div style="border-radius: 28px; overflow: hidden"><img src="img/analyse.jpg" alt="Analyse d'une séance faite : distance, durée, allure et FC comparées au prévu" style="display: block; width: 100%; height: auto"></div></div>
+<div style="width: 100%; border-radius: 36px; background: #0C0D0E; padding: 9px; box-sizing: border-box; box-shadow: 0 20px 40px rgba(49,62,70,.25)"><div style="border-radius: 28px; overflow: hidden"><img src="img/analyse.jpg" alt="Analyse d'une séance faite : distance, durée, allure et FC comparées au prévu" style="display: block; width: 100%; height: auto"></div></div>
 <figcaption style="text-align: center; display: flex; flex-direction: column; gap: 4px"><b style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 20px">Prévu vs réalisé</b><span style="font-size: 15px; color: #56645F; line-height: 1.45">Ta séance relue depuis la montre et comparée au plan.</span></figcaption>
 </figure>
 </div>
@@ -123,12 +124,12 @@ section{padding-top:52px !important;padding-bottom:12px !important}
 <div class="hcard" style="background: #46605F; border-radius: 22px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#CBD2C4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="6"/><path d="M9 3h6M9 21h6M12 9v3l2 1"/></svg><span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: 22px">Envoie sur la montre</span><span style="color: #B6C4BD; font-size: 15px; line-height: 1.5">Un tap. Échauffement, répétitions, allures : tout est sur ton poignet.</span></div>
 <div class="hcard" style="background: #46605F; border-radius: 22px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#CBD2C4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: 22px">Cours, c'est coché</span><span style="color: #B6C4BD; font-size: 15px; line-height: 1.5">À la prochaine ouverture, la séance se coche seule, avec ton prévu vs réalisé.</span></div>
 </div>
-<p style="margin: 0; color: #B6C4BD; font-size: 16px; line-height: 1.55; max-width: 720px">Un imprévu ? Fais glisser une séance à un autre jour. Une blessure, une course déplacée ? Dis-le à Claude : il recalcule la suite sans toucher à ce que tu as déjà fait.</p>
+<p style="margin: 0; color: #B6C4BD; font-size: 16px; line-height: 1.55; max-width: 720px">Un imprévu ? Glisse la séance à un autre jour. Une blessure ? Claude recalcule la suite.</p>
 </div>
 </section>
 
 <section style="padding: 88px 24px 40px">
-<div class="visfirst" style="max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
 <div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
 <p style="margin: 0; font-size: 13px; letter-spacing: .16em; text-transform: uppercase; color: #56645F; font-weight: 700">Le vrai plus</p>
 <h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(36px, 5vw, 60px); line-height: 1">Prévu. Réalisé.<br><span style="color: #56796F">Ajusté.</span></h2>
@@ -168,13 +169,13 @@ section{padding-top:52px !important;padding-bottom:12px !important}
 </section>
 
 <section id="acheter" style="padding: 88px 24px 8px">
-<div style="max-width: 1120px; margin: 0 auto; background: #384F52; color: #EEF1EA; border-radius: 32px; padding: 44px; display: flex; flex-wrap: wrap; gap: 32px; align-items: center; justify-content: space-between">
+<div class="offer" style="max-width: 1120px; margin: 0 auto; background: #384F52; color: #EEF1EA; border-radius: 32px; padding: 44px; display: flex; flex-wrap: wrap; gap: 32px; align-items: center; justify-content: space-between">
 <div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 12px">
-<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(32px, 4.5vw, 52px); line-height: 1">Crée ta propre app de préparation,<br><span style="color: #CBD2C4">prête en quelques minutes.</span></h2>
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(32px, 4.5vw, 52px); line-height: 1" class="offer-t">Crée ta propre app de préparation,<br><span style="color: #CBD2C4">prête en quelques minutes.</span></h2>
 <p style="margin: 0; font-size: 17px; line-height: 1.5; color: #D9E0D8">Paiement sécurisé, téléchargement immédiat, lien aussi envoyé par e-mail.</p>
 </div>
-<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 14px">
-<div style="display: flex; flex-direction: column"><span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 60px; line-height: 1">6,99 €</span><span style="font-size: 15px; color: #B6C4BD">paiement unique · pas d'abonnement</span></div>
+<div class="offer-buy" style="display: flex; flex-direction: column; align-items: flex-start; gap: 14px">
+<div style="display: flex; flex-direction: column"><span class="offer-p" style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 60px; line-height: 1">6,99 €</span><span style="font-size: 15px; color: #B6C4BD">paiement unique · pas d'abonnement</span></div>
 <a href="LIEN_PAIEMENT" style="padding: 18px 30px; border-radius: 16px; background: #CBD2C4; color: #313E46; text-decoration: none; font-weight: 700; font-size: 18px; animation: glow 2.4s infinite">Payer et recevoir le skill</a>
 </div>
 </div>
@@ -201,15 +202,7 @@ section{padding-top:52px !important;padding-bottom:12px !important}
 </ol>
 <a href="LIEN_PAIEMENT" style="align-self: flex-start; margin-top: 8px; padding: 18px 30px; border-radius: 16px; background: #CBD2C4; color: #313E46; text-decoration: none; font-weight: 700; font-size: 18px; animation: glow 2.4s infinite">Payer 6,99 € et recevoir le skill</a>
 </div>
-<div style="flex: 1 1 420px; background: #FBFCFA; border-radius: 28px; padding: 36px; display: flex; flex-direction: column; gap: 14px">
-<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 28px">Ce qu'il te faut</h2>
-<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 10px; font-size: 16px; line-height: 1.5; color: #313E46">
-<li>Un compte Claude, avec l'exécution de code activée. L'offre Pro est conseillée pour l'entretien et la construction.</li>
-<li>Pour l'envoi sur la montre : une COROS (connecteur (plug-in) COROS gratuit), ou une Garmin, Suunto, Apple Watch via athletedata (abonnement athletedata après l'essai gratuit).</li>
-<li>Pas de montre ? L'app fonctionne aussi, tu coches à la main.</li>
-</ul>
-<p style="margin: 6px 0 0; font-size: 14px; line-height: 1.5; color: #56645F">Le plan suit des règles d'entraînement prudentes mais ne remplace pas un avis médical. Douleur qui persiste ou malaise : arrête et consulte.</p>
-</div>
+
 </div>
 </section>
 
@@ -313,6 +306,17 @@ section{padding-top:52px !important;padding-bottom:12px !important}
 </section>
 </div>
 
+<section style="padding: 56px 24px 0">
+<div style="max-width: 1120px; margin: 0 auto; background: #FBFCFA; border-radius: 28px; padding: 36px; display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 28px">Ce qu'il te faut</h2>
+<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 10px; font-size: 16px; line-height: 1.5; color: #313E46">
+<li>Un compte Claude, avec l'exécution de code activée. L'offre Pro est conseillée pour l'entretien et la construction.</li>
+<li>Pour l'envoi sur la montre : une COROS (connecteur (plug-in) COROS gratuit), ou une Garmin, Suunto, Apple Watch via athletedata (abonnement athletedata après l'essai gratuit).</li>
+<li>Pas de montre ? L'app fonctionne aussi, tu coches à la main.</li>
+</ul>
+<p style="margin: 6px 0 0; font-size: 14px; line-height: 1.5; color: #56645F">Le plan suit des règles d'entraînement prudentes mais ne remplace pas un avis médical. Douleur qui persiste ou malaise : arrête et consulte.</p>
+</div>
+</section>
 <div style="height: 56px"></div>
 <footer style="padding: 24px 24px 56px">
 <div style="max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; font-size: 14px; color: #56645F">
