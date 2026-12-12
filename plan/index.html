@@ -28,6 +28,8 @@ a{color:#313E46}a:hover{color:#3E5F57}
 @keyframes bar{0%{transform:scaleX(0)}60%,100%{transform:scaleX(1)}}
 @keyframes scrollapp{0%,8%{transform:translateY(0)}46%,56%{transform:translateY(-693px)}94%,100%{transform:translateY(0)}}
 @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@media (min-width:701px){.shots{flex-wrap:nowrap !important;justify-content:flex-start !important;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;margin:-6px -24px 0 !important;padding:6px 24px 18px !important;cursor:grab;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 24px,#000 calc(100% - 24px),transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 24px,#000 calc(100% - 24px),transparent 100%)}.shots::-webkit-scrollbar{display:none}.shot{flex:0 0 250px !important;max-width:none !important;scroll-snap-align:start}.shots.drag{cursor:grabbing;scroll-snap-type:none;scroll-behavior:auto}.shots img{-webkit-user-drag:none;user-select:none}.shotsNav{display:flex !important}}
+.shotsNav{display:none;justify-content:flex-end;align-items:center;gap:10px;margin:-20px 0 -16px}.shotsNav button{width:44px;height:44px;border-radius:50%;border:1.5px solid #C9D2CC;background:#FFFFFF;color:#2E3A3F;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:background .15s,opacity .15s}.shotsNav button:hover{background:#EEF1EA}.shotsNav button:disabled{opacity:.35;cursor:default}.shotsNav button:focus-visible{outline:2px solid #56796F;outline-offset:2px}
 @media (max-width:700px){.shots{flex-wrap:nowrap !important;justify-content:flex-start !important;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;margin:0 -24px !important;padding:4px 24px 16px !important;scrollbar-width:none}.shots::-webkit-scrollbar{display:none}.shot{flex:0 0 74% !important;max-width:none !important;scroll-snap-align:center}.swipe{display:block !important}}
 @media (max-width:700px){
 header{padding:36px 20px 44px !important}
@@ -74,7 +76,7 @@ section{padding-top:52px !important;padding-bottom:12px !important}
 <div class="hero-vis" style="flex: 1 1 360px; display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-end; gap: 20px">
 <div style="width: 270px; height: 540px; border-radius: 44px; background: #0C0D0E; padding: 12px; box-sizing: border-box; box-shadow: 0 30px 60px rgba(0,0,0,.45)">
 <div style="height: 100%; border-radius: 34px; overflow: hidden; background: #E8ECE3">
-<video src="img/hero.mp4" poster="img/hero.jpg" autoplay muted loop playsinline aria-label="Démo de l'app Road to Paris : changement de couleur (sauge, rose, sauge), navigation dans les semaines, ouverture d'une séance et envoi sur la montre" style="display: block; width: 100%; height: 100%; object-fit: cover"></video>
+<video src="img/hero.mp4" poster="img/hero.jpg" autoplay muted loop playsinline aria-label="Démo de l'app Road to Paris : changement de couleur, navigation dans les semaines, ouverture d'une séance et envoi sur la montre, puis le coach qui adapte une semaine de vacances à la salle de l'hôtel" style="display: block; width: 100%; height: 100%; object-fit: cover"></video>
 </div>
 </div>
 <div class="hero-watch" aria-hidden="true" style="width: 112px; height: 112px; border-radius: 50%; background: #0C0D0E; border: 6px solid #3A3D42; display: flex; flex-direction: column; align-items: center; justify-content: center; margin-bottom: 40px; animation: buzz 3s infinite">
@@ -93,7 +95,8 @@ section{padding-top:52px !important;padding-bottom:12px !important}
 <h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(34px, 4.5vw, 52px); line-height: 1.05">Une vraie app de coaching,<br><span style="color: #56796F">sans abonnement payant.</span></h2>
 <p style="margin: 0; font-size: 18px; line-height: 1.55; color: #56645F">Chaque séance a son schéma d'intensité, ses allures (même par forte chaleur), ses consignes et son bouton pour l'envoyer sur ta montre. Et un coach intégré, à qui tu peux tout demander.</p>
 </div>
-<p class="swipe" style="display: none; margin: -24px 0 0; font-size: 14px; color: #56645F">Fais glisser pour voir les 7 écrans →</p>
+<p class="swipe" style="display: none; margin: -24px 0 0; font-size: 14px; color: #56645F">Fais glisser pour voir les écrans →</p>
+<div class="shotsNav"><button type="button" data-dir="-1" aria-label="Écran précédent"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button><button type="button" data-dir="1" aria-label="Écran suivant"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
 <div class="shots" style="display: flex; flex-wrap: wrap; gap: 28px; justify-content: center; align-items: flex-start">
 <figure class="shot" style="margin: 0; flex: 1 1 220px; max-width: 250px; display: flex; flex-direction: column; align-items: center; gap: 16px">
 <div style="width: 100%; border-radius: 36px; background: #0C0D0E; padding: 9px; box-sizing: border-box; box-shadow: 0 20px 40px rgba(49,62,70,.25)"><div style="border-radius: 28px; overflow: hidden"><img src="img/ecran_app.jpg" alt="L'écran d'accueil de l'app : objectifs, progression, courbe du volume et semaines" style="display: block; width: 100%; height: auto"></div></div>
@@ -120,8 +123,8 @@ section{padding-top:52px !important;padding-bottom:12px !important}
 <figcaption style="text-align: center; display: flex; flex-direction: column; gap: 4px"><b style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 20px">Les imprévus compris</b><span style="font-size: 15px; color: #56645F; line-height: 1.45">Un trail improvisé ? Il compte, dénivelé inclus, et l'app te propose quelle séance il remplace.</span></figcaption>
 </figure>
 <figure class="shot" style="margin: 0; flex: 1 1 220px; max-width: 250px; display: flex; flex-direction: column; align-items: center; gap: 16px">
-<div style="width: 100%; border-radius: 36px; background: #0C0D0E; padding: 9px; box-sizing: border-box; box-shadow: 0 20px 40px rgba(49,62,70,.25)"><div style="border-radius: 28px; overflow: hidden"><img src="img/ecran_coach.jpg" alt="Le coach intégré propose d'alléger la fin de semaine après un trail, avec un bouton Appliquer" loading="lazy" style="display: block; width: 100%; height: auto"></div></div>
-<figcaption style="text-align: center; display: flex; flex-direction: column; gap: 4px"><b style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 20px">Ton coach dans l'app</b><span style="font-size: 15px; color: #56645F; line-height: 1.45">Pose tes questions, il réadapte ta semaine. Rien ne change sans ton « Appliquer ».</span></figcaption>
+<div style="width: 100%; border-radius: 36px; background: #0C0D0E; padding: 9px; box-sizing: border-box; box-shadow: 0 20px 40px rgba(49,62,70,.25)"><div style="border-radius: 28px; overflow: hidden"><img src="img/ecran_coach.jpg" alt="Le coach intégré adapte une semaine de vacances sans vélo ni piscine à la salle de l'hôtel, avec un bouton Appliquer" loading="lazy" style="display: block; width: 100%; height: auto"></div></div>
+<figcaption style="text-align: center; display: flex; flex-direction: column; gap: 4px"><b style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 20px">Ton coach dans l'app</b><span style="font-size: 15px; color: #56645F; line-height: 1.45">Vacances, fatigue, imprévu : il réadapte tes séances. Rien ne change sans ton « Appliquer ».</span></figcaption>
 </figure>
 </div>
 </div>
@@ -337,5 +340,19 @@ section{padding-top:52px !important;padding-bottom:12px !important}
 </div>
 </footer>
 </div>
+<script>
+(function(){var sc=document.querySelector('.shots'),nav=document.querySelector('.shotsNav');if(!sc||!nav)return;
+var bs=nav.querySelectorAll('button');function step(){var f=sc.querySelector('.shot');return f?f.getBoundingClientRect().width+28:280;}
+function upd(){bs[0].disabled=sc.scrollLeft<4;bs[1].disabled=sc.scrollLeft+sc.clientWidth>=sc.scrollWidth-4;}
+bs.forEach(function(b){b.addEventListener('click',function(){sc.scrollBy({left:step()*(+b.dataset.dir),behavior:'smooth'});});});
+sc.addEventListener('scroll',upd,{passive:true});window.addEventListener('resize',upd);upd();
+var down=false,x0=0,l0=0,moved=false;
+sc.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse'||e.button!==0)return;down=true;moved=false;x0=e.clientX;l0=sc.scrollLeft;});
+window.addEventListener('pointermove',function(e){if(!down)return;var dx=e.clientX-x0;if(!moved&&Math.abs(dx)>4){moved=true;sc.classList.add('drag');}if(moved){sc.scrollLeft=l0-dx;e.preventDefault();}});
+window.addEventListener('pointerup',function(){if(!down)return;down=false;if(moved){var w=step(),t=Math.round(sc.scrollLeft/w)*w;sc.classList.remove('drag');sc.scrollTo({left:t,behavior:'smooth'});}});
+sc.addEventListener('click',function(e){if(moved){e.preventDefault();e.stopPropagation();moved=false;}},true);
+sc.addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key==='ArrowLeft'){sc.scrollBy({left:step()*(e.key==='ArrowRight'?1:-1),behavior:'smooth'});e.preventDefault();}});
+sc.tabIndex=0;sc.setAttribute('aria-label','Écrans de l\'app, défilement horizontal');})();
+</script>
 </body>
 </html>
