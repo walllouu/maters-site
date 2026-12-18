@@ -41,6 +41,8 @@ ol.steps li{display:flex;gap:16px;background:#FBFCFA;border:1px solid #D3DACD;bo
 .help{margin-top:40px;padding:22px;border-radius:18px;background:#E1E6DC;font-size:15px}
 .help b{font-size:17px}
 footer{padding:40px 0 56px;font-size:13px;color:#56645F}
+.tutovid{-webkit-mask-image:-webkit-radial-gradient(white,black);transform:translateZ(0);isolation:isolate}
+video[data-tuto]{cursor:pointer;background:#191919}
 </style>
 </head>
 <body>
@@ -89,14 +91,18 @@ document.addEventListener('click',function(e){var b=e.target.closest('[data-copy
   if(navigator.clipboard)navigator.clipboard.writeText(t).then(done,function(){});else{var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy');done();}catch(_){}a.remove();}});
 </script>
 <script>
-/* Tutos : chaque vidéo part du début quand elle arrive à l'écran, marque une pause de 1,5 s à la fin, puis recommence ; elle s'arrête quand on la quitte. */
+/* Tutos : chaque vidéo part du début quand elle arrive à l'écran, marque une pause de 1,5 s à la fin, puis recommence ;
+   elle s'arrête quand on la quitte. Si le téléphone bloque la lecture auto (mode économie d'énergie), un tap la lance. */
 (function(){var vs=document.querySelectorAll('video[data-tuto]');if(!vs.length)return;
-function go(v){v.currentTime=0;var p=v.play();if(p&&p.catch)p.catch(function(){});}
-if(!('IntersectionObserver' in window)){vs.forEach(function(v){v.loop=true;go(v);});return;}
+function go(v){try{if(v.readyState>0&&v.currentTime>0)v.currentTime=0;}catch(e){}var p=v.play();if(p&&p.catch)p.catch(function(){});}
+function stop(v){clearTimeout(v._t);v.pause();try{if(v.readyState>0)v.currentTime=0;}catch(e){}}
+vs.forEach(function(v){v.muted=true;v.setAttribute('muted','');v.playsInline=true;
+ v.addEventListener('ended',function(){clearTimeout(v._t);v._t=setTimeout(function(){if(v._on)go(v);},1500);});
+ v.addEventListener('click',function(){if(v.paused)go(v);else v.pause();});});
+if(!('IntersectionObserver' in window)){vs.forEach(function(v){v.loop=true;});return;}
 var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;
- if(e.isIntersecting){if(!v._on){v._on=true;clearTimeout(v._t);go(v);}}
- else if(v._on){v._on=false;clearTimeout(v._t);v.pause();v.currentTime=0;}});},{threshold:0.6});
-vs.forEach(function(v){v.addEventListener('ended',function(){clearTimeout(v._t);v._t=setTimeout(function(){if(v._on)go(v);},1500);});io.observe(v);});})();
+ if(e.isIntersecting){if(!v._on){v._on=true;go(v);}}else if(v._on){v._on=false;stop(v);}});},{threshold:0.6});
+vs.forEach(function(v){io.observe(v);});})();
 </script>
 </body>
 </html>
