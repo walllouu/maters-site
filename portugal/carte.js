@@ -42,7 +42,7 @@
     zone.innerHTML = '<p class="etat" role="status">Chargement de la carte…</p>';
     let g; try { [g] = await Promise.all([lire(li.dataset.gpx), leaflet()]); }
     catch { zone.innerHTML = '<p class="etat" role="status">La carte ne se charge pas. Vérifie ta connexion, puis referme et rouvre l\'étape.</p>'; return; }
-    zone.innerHTML = '<div class="cadre"><div class="carte"></div><button type="button" class="gr">Agrandir</button></div><div class="alti"></div>';
+    zone.innerHTML = '<div class="cadre"><div class="carte"></div><button type="button" class="gr">Agrandir</button><div class="alti"></div></div>';
     const cadre = zone.firstChild, bt = cadre.querySelector('.gr'), tactile = matchMedia('(pointer:coarse)').matches;
     const map = L.map(cadre.firstChild, { scrollWheelZoom: false, dragging: !tactile, zoomSnap: .25, zoomControl: false });
     L.control.zoom({ zoomInTitle: 'Zoomer', zoomOutTitle: 'Dézoomer' }).addTo(map);

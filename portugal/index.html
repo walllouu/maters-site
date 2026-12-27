@@ -49,7 +49,7 @@ button:focus-visible{outline:3px solid #7FA39A;outline-offset:-3px}
 .cadre{position:relative;isolation:isolate}.carte{height:340px;border-radius:12px;background:#E3E8DC;font-family:inherit}
 .carte .leaflet-tile-pane{filter:grayscale(.72) contrast(.82) brightness(1.1)}
 .gr{position:absolute;z-index:1000;top:10px;right:10px;min-height:44px;padding:8px 16px;border:0;border-radius:11px;background:var(--deep);color:var(--cream);font:600 15px DM,sans-serif;cursor:pointer}
-.plein{position:fixed;inset:0;z-index:50;background:var(--cream)}.plein .carte{height:100%;border-radius:0}.plein .gr{top:calc(10px + env(safe-area-inset-top))}.fige{overflow:hidden}
+.plein{position:fixed;inset:0;z-index:50;background:#fff;display:flex;flex-direction:column}.plein .carte{flex:1;height:auto;min-height:0;border-radius:0}.plein .alti{flex:none;padding:0 16px calc(14px + env(safe-area-inset-bottom))}.plein .lu{margin-top:10px}.plein .gr{top:calc(10px + env(safe-area-inset-top))}.fige{overflow:hidden}
 .lu{display:flex;justify-content:space-between;font-size:14.5px;color:#56696A;margin:14px 0 4px;font-variant-numeric:tabular-nums}
 .pr{position:relative;touch-action:pan-y;cursor:crosshair}.pr svg{display:block;width:100%;height:80px}.pr i{position:absolute;top:0;bottom:0;width:2px;margin-left:-1px;background:#D94000;pointer-events:none}
 .j a.tl{display:inline-flex;min-height:48px;margin-top:14px;padding:11px 20px;border-radius:12px;background:var(--sage);font-weight:700}.j a.tl:hover{background:#b9c3b1}
@@ -92,6 +92,6 @@ footer.w{padding:34px 20px 44px;font-size:14px;color:#56696A}footer a{color:inhe
 <div class="app"><h2>Et pour te préparer ?</h2><p>J'ai créé mon app d'entraînement avec Claude : le plan, la séance du jour sur la montre, et un coach à qui tout demander. Tu peux créer la tienne.</p><a class="b" href="/plan/">Découvrir l'app</a></div>
 </main>
 <footer class="w">Édité par Victor Lucas · <a href="mailto:support@maters.fr">support@maters.fr</a> · <a href="/plan/conditions/">Mentions légales</a> · <a href="/plan/confidentialite/">Confidentialité</a></footer>
-<script src="carte.js" defer></script>
+<script src="carte.js?v=2" defer></script>
 </body>
 </html>
