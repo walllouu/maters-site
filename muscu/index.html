@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Module muscu · ta muscu sur mesure, en salle ou au parc, avec Claude</title>
+<meta name="description" content="Grâce à ce skill, Claude évalue ton niveau et te construit un programme de musculation sur mesure, en salle ou en street workout, dans une app avec mode séance, dessins et charges suivies. Seul ou ajouté à ton app de plan d'entraînement.">
+<meta property="og:title" content="Module muscu · ta salle ou ton parc">
+<meta property="og:description" content="Ton programme de muscu sur mesure avec Claude : salle ou street workout, mode séance, charges suivies.">
+<meta property="og:image" content="https://maters.fr/muscu/img/ecran_muscu_accueil.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&amp;family=DM+Sans:opsz,wght@9..40,500;9..40,700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#E8ECE3}
+html{scroll-behavior:smooth}
+img{max-width:100%}
+a{color:#313E46}a:hover{color:#3E5F57}
+@keyframes rise{0%{opacity:0;transform:translateY(14px)}12%,88%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes pop{0%,10%{transform:scale(0)}22%{transform:scale(1.18)}30%,90%{transform:scale(1)}100%{transform:scale(0)}}
+@keyframes tick{0%,30%{background:transparent;border-color:#B6C4BD}38%,92%{background:#56796F;border-color:#56796F}100%{background:transparent}}
+@keyframes ink{0%,30%{opacity:0}38%,92%{opacity:1}100%{opacity:0}}
+@keyframes fade{0%,30%{opacity:1}38%,92%{opacity:.45}100%{opacity:1}}
+@keyframes knob{0%,25%{transform:translateX(0)}40%,90%{transform:translateX(22px)}100%{transform:translateX(0)}}
+@keyframes track{0%,25%{background:#B6C4BD}40%,90%{background:#56796F}100%{background:#B6C4BD}}
+@keyframes drop{0%{opacity:0;transform:translateY(-60px) rotate(-8deg)}25%{opacity:1;transform:translateY(0) rotate(0)}70%{opacity:1}85%,100%{opacity:0;transform:translateY(10px) scale(.6)}}
+@keyframes buzz{0%,40%,60%,100%{transform:rotate(0)}44%,52%{transform:rotate(-6deg)}48%,56%{transform:rotate(6deg)}}
+@keyframes glow{0%,100%{box-shadow:0 0 0 0 rgba(86,121,111,.55)}50%{box-shadow:0 0 0 10px rgba(86,121,111,0)}}
+@keyframes bar{0%{transform:scaleX(0)}60%,100%{transform:scaleX(1)}}
+@keyframes scrollapp{0%,8%{transform:translateY(0)}46%,56%{transform:translateY(-693px)}94%,100%{transform:translateY(0)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@media (min-width:701px){.shots{flex-wrap:nowrap !important;justify-content:flex-start !important;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;margin:-6px -24px 0 !important;padding:6px 24px 18px !important;cursor:grab;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 24px,#000 calc(100% - 24px),transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 24px,#000 calc(100% - 24px),transparent 100%)}.shots::-webkit-scrollbar{display:none}.shot{flex:0 0 250px !important;max-width:none !important;scroll-snap-align:start}.shots.drag{cursor:grabbing;scroll-snap-type:none;scroll-behavior:auto}.shots img{-webkit-user-drag:none;user-select:none}.shotsNav{display:flex !important}}
+.shotsNav{display:none;justify-content:flex-end;align-items:center;gap:10px;margin:-20px 0 -16px}.shotsNav button{width:44px;height:44px;border-radius:50%;border:1.5px solid #C9D2CC;background:#FFFFFF;color:#2E3A3F;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:background .15s,opacity .15s}.shotsNav button:hover{background:#EEF1EA}.shotsNav button:disabled{opacity:.35;cursor:default}.shotsNav button:focus-visible{outline:2px solid #56796F;outline-offset:2px}
+@media (max-width:700px){.shots{flex-wrap:nowrap !important;justify-content:flex-start !important;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;margin:0 -24px !important;padding:4px 24px 16px !important;scrollbar-width:none}.shots::-webkit-scrollbar{display:none}.shot{flex:0 0 74% !important;max-width:none !important;scroll-snap-align:center}.swipe{display:block !important}}
+@media (max-width:700px){
+header{padding:36px 20px 44px !important}
+.hero-wrap{gap:18px !important}
+.hero-l{display:contents !important}
+.hero-vis{flex-wrap:nowrap !important;gap:0 !important}.hero-watch{width:92px !important;height:92px !important;margin:0 0 28px -46px !important;position:relative;z-index:2}
+.h-lab{order:1}.h-t{order:2}.hero-vis{order:3;margin:6px 0 10px}.h-p{order:4}.h-chips{order:5}.h-cta{order:6}
+section{padding-top:52px !important;padding-bottom:12px !important}
+.hscroll{display:flex !important;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;margin:0 -24px !important;padding:0 24px 10px !important;scrollbar-width:none}
+.hscroll::-webkit-scrollbar,.tuto::-webkit-scrollbar{display:none}
+.hcard{flex:0 0 78% !important;scroll-snap-align:center}
+.offer{padding:24px !important;gap:18px !important;border-radius:24px !important}.offer>div:first-child{flex:1 1 100% !important;gap:8px !important}.offer-t{font-size:26px !important;line-height:1.08 !important}.offer>div:first-child p{font-size:14px !important}.offer-buy{flex-direction:row !important;align-items:center !important;justify-content:space-between;width:100%;flex-wrap:wrap}.offer-p{font-size:38px !important}.offer-buy a{padding:14px 18px !important;font-size:16px !important}
+.visfirst{flex-direction:column !important;align-items:stretch !important;gap:22px !important}
+.visfirst>div{flex:0 0 auto !important;width:100%}
+.visfirst>.vis{order:-1}
+.tuto{display:flex !important;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:4px 24px 20px;scrollbar-width:none}
+.tuto>section{flex:0 0 86%;scroll-snap-align:center;padding:0 !important}
+.tuto .step{flex-direction:column !important;flex-wrap:nowrap !important;align-items:stretch !important;gap:16px !important}
+.tuto .step>div{flex:0 0 auto !important;width:100%}
+.tuto .step>.vis{order:2;min-height:0 !important;padding:22px !important}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none !important}}
+
+@keyframes glow{0%,100%{box-shadow:0 0 0 0 rgba(86,121,111,.55)}50%{box-shadow:0 0 0 12px rgba(86,121,111,0)}}
+.tuto .step>.vis.tutovid{padding:0 !important;box-sizing:border-box;width:100%;max-width:100%}
+.tutovid{-webkit-mask-image:-webkit-radial-gradient(white,black);transform:translateZ(0);isolation:isolate}
+video[data-tuto]{cursor:pointer;background:#191919}
+</style>
+<body>
+<div style="font-family: 'DM Sans', system-ui, sans-serif; font-weight: 500; color: #313E46; background: #E8ECE3">
+<header style="background: #384F52; color: #EEF1EA; padding: 72px 24px 88px"><div class="hero-wrap" style="max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
+<div class="hero-l" style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<p class="h-lab" style="margin: 0; font-size: 13px; letter-spacing: .16em; text-transform: uppercase; color: #B6C4BD">Salle de sport · street workout</p>
+<h1 class="h-t" style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(44px, 6vw, 76px); line-height: .98">Ta muscu,<br>Ton niveau,<br><span style="color: #CBD2C4">Ta salle ou ton parc.</span></h1>
+<p class="h-p" style="margin: 0; font-size: 19px; line-height: 1.5; color: #B6C4BD; max-width: 480px">Tu dis à Claude ce que tu veux travailler, ton niveau, ton matériel et ce que tu aimes : grâce à ce skill, il te construit un programme de musculation sur mesure, dans une app qui te guide exercice par exercice et retient tes charges. Chaque séance existe en version salle et en version street workout.</p>
+<div class="h-chips" style="display: flex; flex-wrap: wrap; gap: 12px"><span style="padding: 10px 16px; border-radius: 999px; background: #46605F; font-size: 15px">Haut, bas ou complet</span><span style="padding: 10px 16px; border-radius: 999px; background: #46605F; font-size: 15px">Machines, haltères ou poids du corps</span><span style="padding: 10px 16px; border-radius: 999px; background: #46605F; font-size: 15px">Seul ou avec ton plan</span></div>
+<a class="h-cta" href="#app" style="align-self: flex-start; margin-top: 8px; padding: 16px 28px; border-radius: 14px; background: #CBD2C4; color: #313E46; text-decoration: none; font-weight: 700; font-size: 17px; animation: glow 2.4s infinite">Découvrir le module</a>
+</div>
+<div class="hero-vis" style="flex: 1 1 360px; display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-end; gap: 20px">
+<div style="width: 270px; border-radius: 44px; background: #0C0D0E; padding: 12px; box-sizing: border-box; box-shadow: 0 30px 60px rgba(0,0,0,.45)"><div style="border-radius: 34px; overflow: hidden; background: #E8ECE3"><img src="img/ecran_muscu_seance.jpg" alt="Le mode séance : hip thrust, dessin du mouvement, charge reprise de la dernière fois et récup qui défile" style="display: block; width: 100%; height: auto"></div></div>
+<div class="hero-watch" aria-hidden="true" style="width: 112px; height: 112px; border-radius: 50%; background: #0C0D0E; border: 6px solid #3A3D42; display: flex; flex-direction: column; align-items: center; justify-content: center; margin-bottom: 40px; animation: float 4s infinite"><span style="font-size: 10px; color: #B6C4BD">Récup</span><span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 24px; color: #CBD2C4">1:30</span><span style="font-size: 10px; color: #B6C4BD">série 2 / 3</span></div>
+</div></div></header>
+
+<section id="app" style="padding: 88px 24px 24px"><div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 14px; max-width: 680px"><p style="margin: 0; font-size: 13px; letter-spacing: .16em; text-transform: uppercase; color: #56645F; font-weight: 700">À l'intérieur</p>
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(34px, 4.5vw, 52px); line-height: 1.05">Un coach de muscu<br><span style="color: #56796F">dans ta poche.</span></h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.55; color: #56645F">Un exercice à la fois, avec son dessin. Tu notes, tu coches, la récup se lance. À la séance suivante, tes charges t'attendent.</p></div>
+<p class="swipe" style="display: none; margin: -24px 0 0; font-size: 14px; color: #56645F">Fais glisser pour voir les écrans →</p>
+<div class="shotsNav"><button type="button" data-dir="-1" aria-label="Écran précédent"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button><button type="button" data-dir="1" aria-label="Écran suivant"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
+<div class="shots" style="display: flex; flex-wrap: wrap; gap: 28px; justify-content: center; align-items: flex-start">
+<figure class="shot" style="margin: 0; flex: 1 1 200px; max-width: 230px; display: flex; flex-direction: column; align-items: center; gap: 16px"><div style="width: 100%; border-radius: 36px; background: #0C0D0E; padding: 9px; box-sizing: border-box; box-shadow: 0 20px 40px rgba(49,62,70,.25)"><div style="border-radius: 28px; overflow: hidden"><img src="img/ecran_muscu_accueil.jpg" alt="L'accueil de l'app muscu : prochaine séance, progression et semaines" style="display: block; width: 100%; height: auto"></div></div><figcaption style="text-align: center; display: flex; flex-direction: column; gap: 4px"><b style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 20px">Ton programme</b><span style="font-size: 15px; color: #56645F; line-height: 1.45">Ta prochaine séance, prête à démarrer.</span></figcaption></figure>
+<figure class="shot" style="margin: 0; flex: 1 1 200px; max-width: 230px; display: flex; flex-direction: column; align-items: center; gap: 16px"><div style="width: 100%; border-radius: 36px; background: #0C0D0E; padding: 9px; box-sizing: border-box; box-shadow: 0 20px 40px rgba(49,62,70,.25)"><div style="border-radius: 28px; overflow: hidden"><img src="img/ecran_muscu_detail.jpg" alt="Détail d'une séance : boutons Salle de sport et Street workout, exercices avec leurs charges et leurs dessins" style="display: block; width: 100%; height: auto"></div></div><figcaption style="text-align: center; display: flex; flex-direction: column; gap: 4px"><b style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 20px">Salle ou street</b><span style="font-size: 15px; color: #56645F; line-height: 1.45">Même travail, au choix du jour.</span></figcaption></figure>
+<figure class="shot" style="margin: 0; flex: 1 1 200px; max-width: 230px; display: flex; flex-direction: column; align-items: center; gap: 16px"><div style="width: 100%; border-radius: 36px; background: #0C0D0E; padding: 9px; box-sizing: border-box; box-shadow: 0 20px 40px rgba(49,62,70,.25)"><div style="border-radius: 28px; overflow: hidden"><img src="img/ecran_muscu_seance.jpg" alt="Le mode séance : dessin du mouvement, charge de la dernière fois, séries à cocher et récup" loading="lazy" style="display: block; width: 100%; height: auto"></div></div><figcaption style="text-align: center; display: flex; flex-direction: column; gap: 4px"><b style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 20px">Le mode séance</b><span style="font-size: 15px; color: #56645F; line-height: 1.45">Un exercice à la fois, la récup se lance.</span></figcaption></figure>
+<figure class="shot" style="margin: 0; flex: 1 1 200px; max-width: 230px; display: flex; flex-direction: column; align-items: center; gap: 16px"><div style="width: 100%; border-radius: 36px; background: #0C0D0E; padding: 9px; box-sizing: border-box; box-shadow: 0 20px 40px rgba(49,62,70,.25)"><div style="border-radius: 28px; overflow: hidden"><img src="img/ecran_muscu_go.jpg" alt="Le minuteur du gainage : effort, série et boutons Pause et Arrêter" loading="lazy" style="display: block; width: 100%; height: auto"></div></div><figcaption style="text-align: center; display: flex; flex-direction: column; gap: 4px"><b style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 20px">Le gainage minuté</b><span style="font-size: 15px; color: #56645F; line-height: 1.45">Go : effort et récup s'enchaînent.</span></figcaption></figure>
+<figure class="shot" style="margin: 0; flex: 1 1 200px; max-width: 230px; display: flex; flex-direction: column; align-items: center; gap: 16px"><div style="width: 100%; border-radius: 36px; background: #0C0D0E; padding: 9px; box-sizing: border-box; box-shadow: 0 20px 40px rgba(49,62,70,.25)"><div style="border-radius: 28px; overflow: hidden"><img src="img/ecran_muscu_progres.jpg" alt="Mes progrès : les charges de chaque exercice au fil des séances" loading="lazy" style="display: block; width: 100%; height: auto"></div></div><figcaption style="text-align: center; display: flex; flex-direction: column; gap: 4px"><b style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 20px">Tes progrès</b><span style="font-size: 15px; color: #56645F; line-height: 1.45">Tes charges, séance après séance.</span></figcaption></figure>
+</div></div></section>
+
+<section style="padding: 72px 24px; background: #384F52; color: #EEF1EA; margin-top: 64px"><div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 36px">
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(32px, 4.5vw, 48px); line-height: 1.05">Chaque séance :<br><span style="color: #CBD2C4">choisis, suis, progresse.</span></h2>
+<p class="swipe" style="display: none; margin: -20px 0 0; font-size: 14px; color: #B6C4BD">Fais glisser →</p>
+<div class="hscroll" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px">
+<div class="hcard" style="background: #46605F; border-radius: 22px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#CBD2C4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10l8-6 8 6v10"/><path d="M9 20v-6h6v6"/></svg><span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: 22px">Salle ou parc</span><span style="color: #B6C4BD; font-size: 15px; line-height: 1.5">Il pleut, la salle est fermée, tu es en vacances : la version street workout fait le même travail.</span></div>
+<div class="hcard" style="background: #46605F; border-radius: 22px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#CBD2C4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg><span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: 22px">Un exercice à la fois</span><span style="color: #B6C4BD; font-size: 15px; line-height: 1.5">Le dessin du mouvement, les repères, tes séries à cocher. L'écran reste allumé.</span></div>
+<div class="hcard" style="background: #46605F; border-radius: 22px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#CBD2C4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg><span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: 22px">Tes charges suivies</span><span style="color: #B6C4BD; font-size: 15px; line-height: 1.5">Reprises d'une séance à l'autre. Toutes tes répétitions passent ? L'app te propose d'augmenter.</span></div>
+</div></div></section>
+
+<section style="padding: 88px 24px 40px"><div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 18px; max-width: 680px"><p style="margin: 0; font-size: 13px; letter-spacing: .16em; text-transform: uppercase; color: #56645F; font-weight: 700">Fait pour toi</p>
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(36px, 5vw, 60px); line-height: 1">Ton niveau.<br><span style="color: #56796F">Tes envies.</span></h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.55; color: #313E46">Pas un programme copié-collé : Claude part de toi, et le skill vérifie que chaque séance tient la route.</p></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 22px 36px">
+<div style="display: flex; gap: 14px; align-items: flex-start"><span style="flex: none; width: 34px; height: 34px; border-radius: 10px; background: #56796F; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4"/></svg></span><span style="font-size: 16px; line-height: 1.5; padding-top: 5px"><b>Ton niveau évalué</b> : un petit test (pompes, tractions, planche) fixe tes charges et ton élastique de départ, sans te mettre dans le dur.</span></div>
+<div style="display: flex; gap: 14px; align-items: flex-start"><span style="flex: none; width: 34px; height: 34px; border-radius: 10px; background: #56796F; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2"/><path d="M12 7v7M8 10h8M9 21l3-7 3 7"/></svg></span><span style="font-size: 16px; line-height: 1.5; padding-top: 5px"><b>Haut, bas ou complet</b> : tu choisis ce que tu veux travailler, Claude répartit les séances dans ta semaine.</span></div>
+<div style="display: flex; gap: 14px; align-items: flex-start"><span style="flex: none; width: 34px; height: 34px; border-radius: 10px; background: #56796F; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7v10M18 7v10M3 10v4M21 10v4M6 12h12"/></svg></span><span style="font-size: 16px; line-height: 1.5; padding-top: 5px"><b>Machines, haltères ou poids du corps</b> : selon ta salle et tes goûts. Un exercice que tu n'aimes pas ? Il n'apparaît pas.</span></div>
+<div style="display: flex; gap: 14px; align-items: flex-start"><span style="flex: none; width: 34px; height: 34px; border-radius: 10px; background: #56796F; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/></svg></span><span style="font-size: 16px; line-height: 1.5; padding-top: 5px"><b>Prudent par défaut</b> : semaines d'adaptation, semaine allégée toutes les 4 semaines, dos ou genoux fragiles pris en compte.</span></div>
+</div></div></section>
+
+<section style="padding: 40px 24px"><div style="max-width: 1120px; margin: 0 auto; background: #FBFCFA; border-radius: 28px; padding: 36px; display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: space-between">
+<div style="flex: 1 1 460px; display: flex; flex-direction: column; gap: 10px"><p style="margin: 0; font-size: 13px; letter-spacing: .16em; text-transform: uppercase; color: #56645F; font-weight: 700">Tu as déjà ton plan d'entraînement ?</p>
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(26px, 3.5vw, 36px); line-height: 1.1">La muscu s'ajoute dans ton app de prépa.</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.55; color: #56645F">Avec le skill <a href="/plan/">plan d'entraînement</a>, tes séances de muscu rejoignent tes footings, ton vélo et ta natation, dans la même app, en respectant tes séances clés. Pas encore ton plan ? Le module marche aussi tout seul.</p></div>
+<a href="#acheter" style="padding: 16px 26px; border-radius: 14px; background: #384F52; color: #EEF1EA; text-decoration: none; font-weight: 700; font-size: 17px">Voir le pack plan + muscu</a>
+</div></section>
+
+<section id="acheter" style="padding: 72px 24px 8px"><div style="max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 24px; align-items: stretch">
+<div class="offer" style="flex: 1 1 420px; background: #384F52; color: #EEF1EA; border-radius: 32px; padding: 40px; display: flex; flex-direction: column; gap: 18px">
+<h2 class="offer-t" style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(30px, 4vw, 44px); line-height: 1">Module muscu</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.5; color: #D9E0D8">Ton programme sur mesure, salle et street workout, dans ton app. Seul ou ajouté à ton app de plan.</p>
+<span style="display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap"><span class="offer-p" style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 56px; line-height: 1">6,99 €</span><span style="font-size: 15px; color: #B6C4BD">paiement unique · pas d'abonnement</span></span>
+<a href="STRIPE_MUSCU" style="align-self: flex-start; padding: 18px 30px; border-radius: 16px; background: #CBD2C4; color: #313E46; text-decoration: none; font-weight: 700; font-size: 18px; animation: glow 2.4s infinite">Payer et recevoir le module</a>
+</div>
+<div class="offer" style="flex: 1 1 420px; background: #FBFCFA; color: #313E46; border-radius: 32px; padding: 40px; display: flex; flex-direction: column; gap: 18px; border: 2px solid #56796F">
+<span style="align-self: flex-start; padding: 4px 10px; border-radius: 999px; background: #56796F; color: #FFFFFF; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase">Pack</span>
+<h2 class="offer-t" style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(30px, 4vw, 44px); line-height: 1">Plan d'entraînement + muscu</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.5; color: #56645F">Les deux skills : ton plan d'endurance (course, trail, vélo, natation) et ta muscu, dans une seule app.</p>
+<span style="display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap"><span class="offer-p" style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 56px; line-height: 1">9,99 €</span><span style="font-size: 15px; color: #56645F">paiement unique · pas d'abonnement</span></span>
+<a href="STRIPE_PACK" style="align-self: flex-start; padding: 18px 30px; border-radius: 16px; background: #384F52; color: #EEF1EA; text-decoration: none; font-weight: 700; font-size: 18px">Payer et recevoir les deux skills</a>
+</div></div></section>
+
+<section style="padding: 72px 24px 24px"><div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px">
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(30px, 4vw, 44px)">Qu'est-ce qu'un skill ?</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 28px"><p style="margin: 0; flex: 1 1 420px; font-size: 18px; line-height: 1.6; color: #313E46">Un skill, c'est un savoir-faire qu'on installe dans Claude : des instructions, des outils et des modèles qui lui apprennent à réaliser une tâche précise, très bien, à chaque fois. Tu l'ajoutes en un clic, et Claude s'en sert dès que tu lui parles de ta muscu.</p>
+<p style="margin: 0; flex: 1 1 420px; font-size: 18px; line-height: 1.6; color: #313E46">Celui-ci embarque une bibliothèque d'une cinquantaine d'exercices dessinés, des règles de programmation et des contrôles de sécurité, et l'app testée au quotidien sur de vraies séances.</p></div>
+</div></section>
+
+<section id="etapes" style="padding: 56px 24px"><div style="max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start">
+<div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 14px"><h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(30px, 4vw, 44px); line-height: 1.05">Ton programme en quelques minutes</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.55; color: #56645F">Le seul vrai moment, c'est la discussion avec Claude : il te pose ses questions, te montre ton programme, tu valides, il publie ton app.</p></div>
+<ol style="flex: 1 1 460px; list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px">
+<li style="display: flex; gap: 16px; background: #FBFCFA; border: 1px solid #D3DACD; border-radius: 18px; padding: 18px"><span style="flex: 0 0 auto; width: 38px; height: 38px; border-radius: 19px; background: #56796F; color: #fff; display: flex; align-items: center; justify-content: center; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 19px">1</span><div><span style="display: block; font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #3E5F57; margin-bottom: 4px">Une seule fois</span><b style="display: block; font-size: 17px; margin-bottom: 2px">Importe le skill</b><p style="margin: 0; color: #56645F; font-size: 15px">Plug-ins → Ajouter → Importer, puis glisse le fichier zip.</p></div></li>
+<li style="display: flex; gap: 16px; background: #FBFCFA; border: 1px solid #D3DACD; border-radius: 18px; padding: 18px"><span style="flex: 0 0 auto; width: 38px; height: 38px; border-radius: 19px; background: #56796F; color: #fff; display: flex; align-items: center; justify-content: center; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 19px">2</span><div><span style="display: block; font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #3E5F57; margin-bottom: 4px">La seule vraie étape</span><b style="display: block; font-size: 17px; margin-bottom: 2px">Discute avec Claude</b><p style="margin: 0; color: #56645F; font-size: 15px">« Utilise le skill module-muscu : je veux travailler le haut du corps, 3 séances par semaine, en salle ou au parc. » Il fait le point sur ton niveau avec toi.</p></div></li>
+<li style="display: flex; gap: 16px; background: #FBFCFA; border: 1px solid #D3DACD; border-radius: 18px; padding: 18px"><span style="flex: 0 0 auto; width: 38px; height: 38px; border-radius: 19px; background: #56796F; color: #fff; display: flex; align-items: center; justify-content: center; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 19px">3</span><div><span style="display: block; font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #3E5F57; margin-bottom: 4px">Automatique</span><b style="display: block; font-size: 17px; margin-bottom: 2px">Ton app est prête</b><p style="margin: 0; color: #56645F; font-size: 15px">Une app muscu rien qu'à toi, ou la muscu ajoutée dans ton app de plan d'entraînement.</p></div></li>
+<li style="display: flex; gap: 16px; background: #FBFCFA; border: 1px solid #D3DACD; border-radius: 18px; padding: 18px"><span style="flex: 0 0 auto; width: 38px; height: 38px; border-radius: 19px; background: #56796F; color: #fff; display: flex; align-items: center; justify-content: center; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 19px">4</span><div><span style="display: block; font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #3E5F57; margin-bottom: 4px">En un instant</span><b style="display: block; font-size: 17px; margin-bottom: 2px">Pose-la sur ton écran d'accueil</b><p style="margin: 0; color: #56645F; font-size: 15px">Safari : Partager → Sur l'écran d'accueil. Android : Chrome, menu ⋮ → Ajouter à l'écran d'accueil.</p></div></li>
+</ol></div></section>
+
+<section style="padding: 24px 24px 0"><div style="max-width: 1120px; margin: 0 auto; background: #FBFCFA; border-radius: 28px; padding: 36px; display: flex; flex-direction: column; gap: 14px">
+<h2 id="prerequis" style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 28px">Ce qu'il te faut</h2>
+<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 10px; font-size: 16px; line-height: 1.5; color: #313E46">
+<li>Un compte Claude (offre Pro conseillée).</li>
+<li>Une salle de sport, un parc de street workout (barre de traction, barres parallèles, banc), ou les deux. Un élastique de traction aide pour débuter.</li>
+<li>Pour ajouter la muscu dans ton app de prépa : le skill <a href="/plan/">plan d'entraînement</a> (ou le pack).</li>
+</ul>
+<p style="margin: 6px 0 0; font-size: 14px; line-height: 1.5; color: #56645F">Le programme suit des règles prudentes mais ne remplace pas un avis médical. Douleur qui persiste, blessure ou reprise après une longue pause : consulte avant de commencer.</p>
+</div></section>
+<div style="height: 56px"></div>
+<footer style="padding: 24px 24px 56px"><div style="max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; font-size: 14px; color: #56645F"><span>Édité par Victor Lucas, entrepreneur individuel · SIRET 934 719 048 00019 · <a href="mailto:support@maters.fr">support@maters.fr</a></span><span><a href="/plan/conditions/">Conditions de vente et mentions légales</a> · <a href="/plan/confidentialite/">Confidentialité</a></span></div></footer>
+</div>
+<script>
+(function(){var sc=document.querySelector('.shots'),nav=document.querySelector('.shotsNav');if(!sc||!nav)return;
+var bs=nav.querySelectorAll('button');function step(){var f=sc.querySelector('.shot');return f?f.getBoundingClientRect().width+28:280;}
+function upd(){nav.style.visibility=sc.scrollWidth>sc.clientWidth+4?'':'hidden';bs[0].disabled=sc.scrollLeft<4;bs[1].disabled=sc.scrollLeft+sc.clientWidth>=sc.scrollWidth-4;}
+bs.forEach(function(b){b.addEventListener('click',function(){sc.scrollBy({left:step()*(+b.dataset.dir),behavior:'smooth'});});});
+sc.addEventListener('scroll',upd,{passive:true});window.addEventListener('resize',upd);upd();
+var down=false,x0=0,l0=0,moved=false;
+sc.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse'||e.button!==0)return;down=true;moved=false;x0=e.clientX;l0=sc.scrollLeft;});
+window.addEventListener('pointermove',function(e){if(!down)return;var dx=e.clientX-x0;if(!moved&&Math.abs(dx)>4){moved=true;sc.classList.add('drag');}if(moved){sc.scrollLeft=l0-dx;e.preventDefault();}});
+window.addEventListener('pointerup',function(){if(!down)return;down=false;if(moved){var w=step(),t=Math.round(sc.scrollLeft/w)*w;sc.classList.remove('drag');sc.scrollTo({left:t,behavior:'smooth'});}});
+sc.addEventListener('click',function(e){if(moved){e.preventDefault();e.stopPropagation();moved=false;}},true);
+sc.addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key==='ArrowLeft'){sc.scrollBy({left:step()*(e.key==='ArrowRight'?1:-1),behavior:'smooth'});e.preventDefault();}});
+sc.tabIndex=0;sc.setAttribute('aria-label','Écrans de l\'app, défilement horizontal');})();
+</script>
+</body>
+</html>
